@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "BisulfiteAmpliconseq"
+version = "0.1.0"
+description = "Bisulfite amplicon sequencing analysis with methylpy"
+requires-python = ">=3.7"
+dependencies = [
+    "matplotlib>=3.5",
+    "pandas>=1.3",
+    "seaborn>=0.11.2",
+    "statsmodels>=0.13",
+]
+
+[project.scripts]
+BisulfiteAmpliconseq = "BisulfiteAmpliconseq.BSA_seq:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]

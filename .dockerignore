@@ -1,0 +1,6 @@
+**
+!Dockerfile
+!runtime-linux-64.lock
+!dist/
+!dist/noarch/
+!dist/noarch/bisulfiteampliconseq-*.conda

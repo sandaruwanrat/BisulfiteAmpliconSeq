@@ -1,0 +1,7 @@
+
+/bisulfiteampliconseq-docker.tar
+/bisulfiteampliconseq.sif
+/dist/
+/runtime-linux-64.lock.bak
+__pycache__/
+*.pyc

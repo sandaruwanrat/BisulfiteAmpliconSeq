@@ -1,0 +1,24 @@
+Bootstrap: docker-archive
+From: bisulfiteampliconseq-docker.tar
+
+%labels
+    org.opencontainers.image.title BSASPipeline
+    org.opencontainers.image.version 0.1.0
+    Author sandaruwan13@live.com
+    Version v0.1.0
+
+%environment
+    export PATH="/opt/conda/bin:$PATH"
+    export MPLBACKEND=Agg
+    export MPLCONFIGDIR=/tmp/bisulfiteampliconseq-matplotlib
+
+%runscript
+   exec /opt/conda/bin/BisulfiteAmpliconseq "$@"
+
+%test
+    set -e
+    /opt/conda/bin/BisulfiteAmpliconseq --help
+    test "$(/opt/conda/bin/cutadapt --version)" = 1.18
+
+
+   
