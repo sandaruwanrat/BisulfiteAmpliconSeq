@@ -4,6 +4,8 @@ BisulfiteAmpliconSeq analyzes single-end bisulfite amplicon sequencing reads. It
 
 Version 0.1.0 uses Python 3.7.12, methylpy 1.4.3, Cutadapt 1.18, and Bowtie2 2.4.5 in the locked container environment. The examples target Linux x86-64.
 
+<img src="https://github.com/user-attachments/assets/d57f001a-c34d-428f-954c-8b51ab77a97a" alt="Bisulfite AmpliconSeq analysis Workflow" style="width:50%; height:auto;">
+
 ## Install with Conda
 
 On Linux x86-64, create an environment using the [Bioconda package](https://anaconda.org/bioconda/bisulfiteampliconseq).
