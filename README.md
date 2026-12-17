@@ -1,5 +1,7 @@
 # BisulfiteAmpliconSeq
 
+[![Bioconda version](https://anaconda.org/bioconda/bisulfiteampliconseq/badges/version.svg)](https://anaconda.org/bioconda/bisulfiteampliconseq)
+
 BisulfiteAmpliconSeq analyzes single-end bisulfite amplicon sequencing reads. It uses methylpy to trim and align reads, filter alignments by CH methylation, and call methylation at individual cytosines. It reports methylation and coverage for CG, CHG, and CHH contexts and creates a barplot and output a PDF for each amplicon.
 
 Version 0.1.0 uses Python 3.7.12, methylpy 1.4.3, Cutadapt 1.18, and Bowtie2 2.4.5 in the locked container environment. The examples target Linux x86-64.
@@ -43,8 +45,8 @@ sample_3	target_loci_ref.fa
 ```
 
 - Name each gzip-compressed FASTQ `<sample>.fastq.gz`.
-- Provide one `<amplicon_id>.bed` file per FASTA record. For a FASTA header starting with `>amplicon_one`, use `amplicon_one.bed` with `amplicon_one` in its first column. Use zero-based, half-open BED coordinates.
-- Give the pipeline write access to the reference directory so it can create Bowtie2 and FASTA indexes. It also needs write access to the output directory.
+- Provide one `<amplicon_id>.bed` file per FASTA record. For a FASTA header starting with `>amplicon_A`, use `amplicon_A.bed` with `amplicon_A` in its first column. Use zero-based, half-open BED coordinates.
+
 
 From `analysis/`, run the installed command.
 
